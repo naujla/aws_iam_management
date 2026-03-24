@@ -1,0 +1,7 @@
+users:
+  - username: raj
+    roles: [AmazonEC2FullAccess]
+  - username: sham
+    roles: [AmazonS3ReadOnlyAccess]
+  - username: billi
+    roles: [AmazonS3ReadOnlyAccess, AmazonEC2FullAccess]
